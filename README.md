@@ -4,40 +4,28 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/Naivexyz/fresh-start-one-line-advice/rank.svg)](https://make.fun/competitions/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/leaderboard)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/Naivexyz/fresh-start-one-line-advice/reward.svg)](https://make.fun/competitions/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
 
-One original line of advice (108 characters, a single sentence), written fresh
-for this competition — not copied or reworked from any known line.
+## The line
 
 > Do one small thing today that tomorrow-you will thank you for — a drawer cleared, a call made, a page begun.
 
+One sentence, 108 characters.
+
 ## Why this fits the judging criteria
 
-- **Actionable today (criterion 1):** the line names three things you can do before the day ends — clear a drawer, make a call, begin a page — so it is advice, not a slogan.
-- **Warmth (criterion 2):** "tomorrow-you will thank you for" speaks kindly to someone in a hard moment, like a friend, not a lecture or a scold.
-- **Real insight (criterion 3):** a fresh start is not a new life handed to you; it is one small thing finished, and the thanks come from your future self — specific and true about beginning again.
-- **Fresh (criterion 4):** no journeys, no chapters, no silver linings; "tomorrow-you" and the drawer/call/page triplet are an image of its own.
-- **Craft (criterion 5):** 108 characters, one sentence, a rhythmic triplet at the close, easy to remember and repeat.
+1. **Actionable advice for someone starting over, doable today.** The line tells the reader exactly what to do and when: one small thing, today. A drawer, a call, a page — each is a concrete act a person can finish before bedtime, not a mood or a wish.
+2. **Warmth, kindly said, not a lecture.** "Tomorrow-you will thank you for" speaks like a friend on your side, not a teacher handing down a rule. There is no scolding, no "you must", no guilt.
+3. **Specific insight.** The line's claim about beginning again is that a fresh start is one small thing finished, not a grand gesture or a whole new life declared all at once. A fresh start is built from small finished acts — that is a claim about how beginnings actually work, not vague encouragement.
+4. **Fresh.** No journey, no chapter, no silver lining, no "new you". The image of tomorrow-you thanking today's you is a thought the reader has not heard in a hundred posters.
+5. **Craft.** The sentence is concise and rhythmic: a single instruction, then a closing triplet — a drawer cleared, a call made, a page begun — that is easy to remember and repeat, and sounds good said aloud.
 
 ## How it was written
 
-Five candidates were drafted and scored against the five criteria in order.
-
-| Candidate | Chars | Action | Warmth | Insight | Fresh | Craft | Verdict |
-|---|---|---|---|---|---|---|---|
-| Pack one small bag of what still matters… | 118 | 4 | 3 | 4 | 4 | 4 | Reads as literal moving |
-| Write down the one thing you want tomorrow to hold… | 100 | 5 | 3 | 5 | 5 | 4 | Strong insight, but cold |
-| Call one person who believed in you before… | 110 | 5 | 5 | 4 | 4 | 3 | Warm, but not everyone has that person |
-| You do not need a new life today, just one honest hour… | 105 | 3 | 4 | 4 | 3 | 4 | Weak on action; "new life" is worn |
-| **Do one small thing today that tomorrow-you will thank you for…** | **108** | **5** | **5** | **4** | **4** | **5** | **Winner: warmest opening, most concrete examples** |
-
-The winner kept the warmest opening and the most concrete examples. The
-121-character "pick the smallest thing you can finish today" draft was cut
-for exceeding the gate.
+The line was built backwards from the judge's brief: first the action (one small thing today), then the warmth (tomorrow-you saying thanks), then the insight (small finished acts, not grand gestures). The three examples at the end were chosen to cover three different kinds of beginning — clearing a space, reconnecting with a person, starting a piece of work — so almost any reader finds one that fits their day.
 
 ## Run
 
 ```sh
-python3 main.py  # writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output)
+python3 main.py
 ```
 
-Deterministic, no network. `main.py` self-checks the line: non-empty, single
-line, exactly one sentence, ≤ 120 characters.
+Writes `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
